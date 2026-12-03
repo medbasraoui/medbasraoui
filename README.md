@@ -12,10 +12,10 @@ I build responsive web applications, REST APIs, and practical software systems. 
 
 | Project | Description | Tech |
 |---|---|---|
-| [SUPMTI Revue](https://github.com/medbasraoui/supmti_revu) | Academic journal and peer-review management platform | React, Node.js, Express, MySQL |
 | [SUPMTI Oujda API](https://github.com/medbasraoui/supmti-oujda-api) | Backend services for institutional web applications | Node.js, Express, REST |
 | [SUPMTI Oujda Web Portal](https://github.com/medbasraoui/supmti-oujda-web-portal) | Public institutional web portal | React, JavaScript, Vite |
 | [Todo App CI/CD](https://github.com/medbasraoui/todo-app-ci-cd) | Task application with automated CI/CD workflows | Java, GitHub Actions |
+| SUPMTI Revue Platform *(private)* | Academic journal and peer-review management platform | React, Node.js, Express, MySQL |
 
 ## Tech stack
 
